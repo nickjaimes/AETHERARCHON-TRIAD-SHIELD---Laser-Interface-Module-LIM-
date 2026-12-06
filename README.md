@@ -1525,3 +1525,13 @@ https://img.shields.io/badge/Quantum-Consciousness-9cf
 "Defending with Light, Guided by Consciousness"
 
 </div>
+
+---
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. TECHNICAL IMPLEMENTATION`
+2. `2. COMPLETE PROJECT PACKAGE`
+3. `3. WHITEPAPER`
